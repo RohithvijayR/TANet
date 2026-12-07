@@ -1,0 +1,33 @@
+{
+  "model_name": "tanet_phishing_gbdt_calibrated",
+  "version": "2.0.0",
+  "num_features": 15,
+  "feature_names": [
+    "url_length",
+    "hostname_length",
+    "path_length",
+    "query_length",
+    "dot_count",
+    "hyphen_count",
+    "digit_ratio",
+    "subdomain_depth",
+    "shannon_entropy",
+    "is_https",
+    "is_ip_host",
+    "has_punycode",
+    "brand_impersonation_score",
+    "suspicious_tld_score",
+    "credential_keyword_count"
+  ],
+  "dataset_size": 12000,
+  "test_accuracy": 1.0,
+  "roc_auc": 1.0,
+  "hard_negative_fp_rate": 0.0,
+  "public_benign_fp_rate": 0.0,
+  "onnx_input_name": "float_input",
+  "onnx_output_names": [
+    "label",
+    "probabilities"
+  ],
+  "model_size_bytes": 109457
+}

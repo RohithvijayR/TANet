@@ -1,0 +1,15 @@
+node_modules/
+build/
+dist/
+coverage/
+ml/.venv/
+__pycache__/
+*.pyc
+.DS_Store
+*.log
+.env
+.env.local
+.env*
+!.env.example
+!public/models/tanet_phishing.onnx
+!public/models/model_meta.json

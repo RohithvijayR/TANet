@@ -1,0 +1,56 @@
+{
+  "manifest_version": 3,
+  "name": "TANet v2 — Threat Analysis Network",
+  "version": "2.0.0",
+  "description": "Privacy-first on-device phishing & local-network threat detection with XAI breakdown.",
+  "permissions": [
+    "webNavigation",
+    "storage",
+    "tabs",
+    "scripting",
+    "offscreen"
+  ],
+  "host_permissions": [
+    "<all_urls>"
+  ],
+  "action": {
+    "default_popup": "index.html",
+    "default_title": "TANet v2 Threat Scanner"
+  },
+  "background": {
+    "service_worker": "background.js",
+    "type": "module"
+  },
+  "content_scripts": [
+    {
+      "matches": [
+        "https://*.netlify.app/*",
+        "http://*.netlify.app/*",
+        "https://*.vercel.app/*",
+        "http://*.vercel.app/*",
+        "https://*.github.io/*",
+        "http://*.github.io/*",
+        "https://*.pages.dev/*",
+        "http://*.pages.dev/*"
+      ],
+      "js": [
+        "domScanner.js"
+      ],
+      "run_at": "document_idle"
+    }
+  ],
+  "content_security_policy": {
+    "extension_pages": "script-src 'self' 'wasm-unsafe-eval'; object-src 'self';"
+  },
+  "web_accessible_resources": [
+    {
+      "resources": [
+        "models/*",
+        "*.wasm"
+      ],
+      "matches": [
+        "<all_urls>"
+      ]
+    }
+  ]
+}

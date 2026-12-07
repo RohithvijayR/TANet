@@ -1,0 +1,8 @@
+{
+  "name": "TANet v2 — Threat Analysis Network",
+  "description": "Privacy-first, real-time AI phishing detection browser extension UI and interactive threat-analysis simulator with a 3-layer hybrid pipeline and Explainable AI.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
